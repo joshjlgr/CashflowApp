@@ -1,0 +1,26 @@
+{
+  "name": "BudgetCategory",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Category name"
+    },
+    "monthly_limit": {
+      "type": "number",
+      "description": "Monthly budget limit"
+    },
+    "icon": {
+      "type": "string",
+      "description": "Icon name for the category"
+    },
+    "color": {
+      "type": "string",
+      "description": "Color identifier for the category"
+    }
+  },
+  "required": [
+    "name",
+    "monthly_limit"
+  ]
+}

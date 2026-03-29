@@ -1,0 +1,42 @@
+{
+  "name": "Transaction",
+  "type": "object",
+  "properties": {
+    "description": {
+      "type": "string",
+      "description": "What the transaction is for"
+    },
+    "amount": {
+      "type": "number",
+      "description": "Transaction amount (positive number)"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "income",
+        "expense"
+      ],
+      "description": "Whether this is income or expense"
+    },
+    "category": {
+      "type": "string",
+      "description": "Category of the transaction"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date of the transaction"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Optional notes"
+    }
+  },
+  "required": [
+    "description",
+    "amount",
+    "type",
+    "category",
+    "date"
+  ]
+}
